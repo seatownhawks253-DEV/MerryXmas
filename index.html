@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b2a5b">
+  <meta name="description" content="Danny's festive Christmas countdown. Wishing you a Merry Christmas!">
+  <title>Danny's Merry Christmas Countdown</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/images/santa-hat.png">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <picture>
+      <source media="(min-width: 900px)" srcset="assets/images/village-bg-wide.jpg">
+      <img src="assets/images/village-bg.jpg" alt="">
+    </picture>
+  </div>
+
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+  <div class="sparkle-layer" id="sparkle-layer" aria-hidden="true"></div>
+  <div class="top-garland" aria-hidden="true">
+    <div class="lights" id="top-lights"></div>
+  </div>
+
+  <main class="page">
+    <header class="hero">
+      <div class="name-wrap">
+        <img class="hat" src="assets/images/santa-hat.png" alt="" width="220" height="160">
+        <h1 class="visually-hidden">DANNY</h1>
+        <img class="danny-art" src="assets/images/danny-letters.png" alt="DANNY" width="1101" height="343">
+        <img class="holly holly--name-left" src="assets/images/holly.png" alt="" width="90" height="86">
+        <img class="holly holly--name-right" src="assets/images/holly.png" alt="" width="90" height="86">
+        <img class="cane cane--name-left" src="assets/images/candy-cane.png" alt="" width="70" height="118">
+        <img class="cane cane--name-right" src="assets/images/candy-cane.png" alt="" width="70" height="118">
+      </div>
+      <p class="wishing">
+        <span class="visually-hidden">Wishing You a</span>
+        <img src="assets/images/wishing-letters.png" alt="" width="949" height="213">
+      </p>
+    </header>
+
+    <section class="countdown-stage" aria-labelledby="countdown-heading">
+      <h2 id="countdown-heading" class="visually-hidden">Christmas countdown</h2>
+      <img class="hero-santa" src="assets/images/santa.png" alt="Santa Claus waving" width="220" height="352">
+      <div class="sign">
+        <img class="sign-art" src="assets/images/countdown-sign.png" alt="" width="913" height="544">
+        <div class="timer" id="timer">
+          <div class="timer__unit">
+            <span class="timer__value" id="days">00</span>
+            <span class="timer__label">Days</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__value" id="hours">00</span>
+            <span class="timer__label">Hours</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__value" id="minutes">00</span>
+            <span class="timer__label">Minutes</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__value" id="seconds">00</span>
+            <span class="timer__label">Seconds</span>
+          </div>
+        </div>
+        <p class="christmas-day" id="christmas-day" hidden>It's Christmas Day!</p>
+        <div class="sign-snow" aria-hidden="true"></div>
+      </div>
+      <img class="hero-snowman" src="assets/images/snowman.png" alt="Smiling snowman" width="200" height="288">
+    </section>
+
+    <section class="greeting">
+      <img class="holly holly--merry-left" src="assets/images/holly.png" alt="" width="88" height="84">
+      <img class="holly holly--merry-right" src="assets/images/holly.png" alt="" width="88" height="84">
+      <img class="cane cane--merry-left" src="assets/images/candy-cane.png" alt="" width="78" height="130">
+      <img class="cane cane--merry-right" src="assets/images/candy-cane.png" alt="" width="78" height="130">
+      <h2 class="visually-hidden">Merry Christmas</h2>
+      <img class="merry-art" src="assets/images/merry-christmas-letters.png" alt="Merry Christmas" width="1106" height="506">
+    </section>
+
+    <section class="yard" aria-hidden="true">
+      <img class="yard-tree yard-tree--left" src="assets/images/tree.png" alt="">
+      <img class="yard-gifts yard-gifts--left" src="assets/images/gifts.png" alt="">
+      <img class="yard-gifts yard-gifts--right" src="assets/images/gifts.png" alt="">
+      <img class="yard-tree yard-tree--right" src="assets/images/tree.png" alt="">
+    </section>
+
+    <footer class="page-footer">
+      <div class="music-controls">
+        <button type="button" class="icon-btn" id="music-play" aria-pressed="false" aria-label="Play Christmas music">
+          <span class="icon-btn__glyph" aria-hidden="true">▶</span>
+          <span class="icon-btn__label">Play</span>
+        </button>
+        <button type="button" class="icon-btn" id="music-mute" aria-pressed="false" aria-label="Mute Christmas music">
+          <span class="icon-btn__glyph" aria-hidden="true">♪</span>
+          <span class="icon-btn__label">Mute</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <div class="celebration" id="celebration" hidden>
+    <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+    <p class="celebration__message">It's Christmas Day!</p>
+  </div>
+
+  <audio id="christmas-audio" src="assets/audio/christmas-instrumental.wav" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
